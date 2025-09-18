@@ -1,0 +1,21 @@
+# Ambiente virtual
+venv/
+env/
+
+# ChromaDB database local  
+chromadb_db/
+
+# Configuração local
+.env
+.env.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Outros
+.DS_Store
+*.log
+.vscode/
+.idea/
